@@ -1,0 +1,16 @@
+QUAN LY NHA TRO v5.1 - STARTUP FIX
+
+Da sua loi v5 bam MO_UNG_DUNG.bat nhung ung dung thoat ngay.
+Nguyen nhan: phan khoi tao giao dien bi chen nham vao class Database.
+
+Cach chay:
+1. Giai nen toan bo thu muc moi.
+2. Chay MO_UNG_DUNG.bat de dung database that.
+3. Chay CHAY_DU_LIEU_MAU.bat de dung nhatro_sample.db.
+
+Neu ung dung co loi khoi dong:
+- Ung dung se hien hop thoai loi thay vi im lang thoat.
+- Chi tiet loi duoc ghi vao error_log.txt.
+- Co the chay KIEM_TRA_LOI.bat de xem traceback trong cua so CMD.
+
+Khong can copy thu muc .venv tu ban cu. Ban moi se tu tao .venv khi chay lan dau.

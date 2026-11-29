@@ -1,0 +1,17 @@
+THIET LAP QR THANH TOAN
+======================
+
+1. Mo ung dung.
+2. Vao "Cai dat / QR".
+3. Chon ngan hang nhan tien.
+4. Nhap so tai khoan va ten chu tai khoan.
+5. De noi dung mac dinh la "TIEN TRO" hoac doi theo y ban.
+6. Bat "QR" va bam Luu cai dat.
+7. Mo mot hoa don -> Xuat PDF.
+
+PDF se tu chen ma QR voi dung so tien va noi dung cua hoa don.
+
+Luu y:
+- Can Internet luc tao QR VietQR.
+- Neu mat mang, PDF van tao duoc nhung QR co the khong hien.
+- QR chi giup chuyen khoan nhanh. App chua tu dong biet tien da ve tai khoan.

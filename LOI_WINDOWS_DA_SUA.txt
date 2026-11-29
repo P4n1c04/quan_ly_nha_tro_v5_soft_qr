@@ -1,0 +1,13 @@
+BẢN SỬA LỖI WINDOWS CMD
+
+Lỗi cũ: CMD hiểu sai file .bat UTF-8/LF và coi từng phần chữ tiếng Việt là lệnh.
+
+Bản này đã sửa:
+- MO_UNG_DUNG.bat: ASCII 100%, CRLF chuẩn Windows.
+- CHAY_DU_LIEU_MAU.bat: ASCII 100%, CRLF chuẩn Windows.
+- Không cần activate virtualenv; gọi trực tiếp .venv\Scripts\python.exe.
+- Tự thử py -3, nếu không có thì thử python.
+
+Cách test:
+1. Double-click CHAY_DU_LIEU_MAU.bat để mở dữ liệu mẫu.
+2. Double-click MO_UNG_DUNG.bat để dùng dữ liệu thật.

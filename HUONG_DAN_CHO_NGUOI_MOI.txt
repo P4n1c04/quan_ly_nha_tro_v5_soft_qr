@@ -1,0 +1,39 @@
+QUẢN LÝ NHÀ TRỌ - CÁCH DÙNG RẤT NGẮN
+======================================
+
+MỞ APP
+------
+Windows: bấm đúp file MO_UNG_DUNG.bat
+Lần đầu máy cần có Internet để cài thành phần cần thiết.
+
+HẰNG NGÀY / HẰNG THÁNG CHỈ CẦN NHỚ 4 VIỆC
+------------------------------------------
+1. Có khách mới:
+   - Phòng trọ -> Thêm phòng (nếu chưa có phòng)
+   - Người thuê -> Thêm người thuê
+
+2. Cuối tháng tính tiền:
+   - Tính tiền tháng
+   - Chọn phòng
+   - Nhập chỉ số điện MỚI và nước MỚI
+   - Bấm TẠO HÓA ĐƠN
+
+3. In/gửi hóa đơn:
+   - Sau khi tạo hóa đơn, app hỏi có muốn xuất PDF ngay không
+   - Hoặc vào Hóa đơn / Thu tiền -> chọn hóa đơn -> PDF
+
+4. Khách trả tiền:
+   - Hóa đơn / Thu tiền -> chọn hóa đơn -> Đã thu
+
+MÀU / TRẠNG THÁI TRÊN TRANG CHỦ
+--------------------------------
+- Đầy: khu đã kín phòng
+- Còn phòng: vẫn còn phòng trống
+- Chưa thu: hóa đơn chưa nhận tiền
+- Việc cần chú ý: app tự đếm hóa đơn chưa tạo, chưa thu và người chưa đánh dấu tạm trú
+
+DỮ LIỆU
+-------
+Dữ liệu nằm trong file nhatro.db và được lưu tự động.
+Không xóa file này nếu muốn giữ dữ liệu.
+Nên vào Cài đặt / Sao lưu để sao lưu định kỳ.
